@@ -5,8 +5,8 @@ using System.Reflection;
 using BepInEx;
 using BepInEx.Unity.IL2CPP;
 
-[assembly:AssemblyVersion("0.3.28.0")]
-[BepInPlugin("local.warhammercoop.bootstrap","Warhammer Co-op Bootstrap","0.3.28")]
+[assembly:AssemblyVersion("1.0.0.0")]
+[BepInPlugin("local.warhammercoop.bootstrap","Warhammer Co-op Bootstrap","1.0.0")]
 public sealed class CoopBootstrap : BasePlugin
 {
     public override void Load()
