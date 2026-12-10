@@ -1,3 +1,7 @@
+# Release 1.0.0
+
+The Windows release was built from the 0.3.28 gameplay code with updated assembly and network version identifiers. All 206 networking and campaign checks passed. The installer was exercised against a clean staging directory using the pinned BepInEx archive. Both installed mod assemblies matched the release payload and reported version 1.0.0.0. The seven-file ZIP contains no GIFs, source files or promotional media.
+
 # Validation for 0.3.28 experimental
 
 The guest displays the host flamer geometry using the original game atlas. Paired captures cover the standard flamer at ranks 1 and 8 and the heavy flamer at rank 1. In a separate geometry check, the guest displayed 4,612 emitter samples across 460 received frames. Each sample retained the transmitted vertex count, triangle count and bounds. The two cameras can still produce different edge filtering and combat overlays.

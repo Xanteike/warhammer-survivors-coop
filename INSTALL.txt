@@ -1,0 +1,13 @@
+WARHAMMER SURVIVORS CO-OP 1.0.0
+Windows x64 | Warhammer Survivors 2.1.6
+
+1. Close the game. Extract the entire ZIP into a folder.
+2. Run Install.exe. When prompted, choose the folder containing WarhammerSurvivors.exe.
+   To find it in Steam, right-click the game and choose Manage > Browse local files.
+3. In Steam, open Properties > General > Launch Options. Add --wh-coop and launch the game.
+   Allow internet access for the BepInEx setup and the first launch.
+4. Open Co-op. The host creates a Steam lobby, copies the code and sends it to the guests.
+   Guests paste the code and join. Use the same game and mod versions on every PC.
+
+To play solo without activating the co-op plugin, remove --wh-coop from Launch Options.
+Illustrated guide and issue tracker: https://github.com/Xanteike/warhammer-survivors-coop
