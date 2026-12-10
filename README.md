@@ -1,6 +1,6 @@
-# Warhammer Survivors Co-op
+# Warhammer Survivors Multiplayer Mod
 
-Take a friend into **Warhammer 40,000** or **Age of Sigmar**. Up to four players can share a campaign over Steam or LAN. Everyone has their own screen, hero and equipment. The host keeps the party’s progress in a separate co-op save.
+Play **Warhammer Survivors co-op** with 2–4 players on Windows. This unofficial online multiplayer mod lets friends join both the **Warhammer 40,000** and **Age of Sigmar** campaigns over Steam or LAN. Each player has their own screen, hero and equipment. The host keeps the party’s progress in a separate co-op save.
 
 **[Download the Windows release](https://github.com/Xanteike/warhammer-survivors-coop/releases/download/v1.0.0/WarhammerCoop-1.0.0-Windows.zip)** · [Install](#installation) · [Host or join](#host-or-join) · [Report a bug](https://github.com/Xanteike/warhammer-survivors-coop/issues/new?template=bug.md)
 
