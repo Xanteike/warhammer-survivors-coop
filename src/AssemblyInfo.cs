@@ -1,2 +1,2 @@
 using System.Reflection;
-[assembly:AssemblyVersion("0.3.28.0")]
+[assembly:AssemblyVersion("1.0.0.0")]

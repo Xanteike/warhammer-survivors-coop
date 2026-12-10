@@ -29,7 +29,7 @@ internal static class Protocol
 {
     private static readonly JsonSerializerOptions EnvelopeOptions=new(){MaxDepth=4};
     internal const int MaxPacket = 16 * 1024;
-    internal const string Build = "WH-2.1.6-0.3.28-experimental-1";
+    internal const string Build = "WH-2.1.6-1.0.0-1";
     // This build deliberately exposes lobby messages only. Unknown gameplay messages
     // are rejected instead of applying unvalidated state or touching a save file.
     internal static byte[] Encode(WireMessage message)

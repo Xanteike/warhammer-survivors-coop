@@ -7,7 +7,7 @@ using BepInEx.Unity.IL2CPP;
 
 namespace WarhammerCoop;
 
-[BepInPlugin("local.warhammercoop", "Warhammer Co-op", "0.3.28")]
+[BepInPlugin("local.warhammercoop", "Warhammer Co-op", "1.0.0")]
 public sealed class Plugin : BasePlugin
 {
     internal static ManualLogSource Logger = null!;
