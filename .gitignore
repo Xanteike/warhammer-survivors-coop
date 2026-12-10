@@ -1,0 +1,11 @@
+build/
+refs/
+*.dll
+*.pdb
+**/saves/
+**/backups/
+**/cache/
+BepInEx/
+dotnet/
+*.log
+*.user
